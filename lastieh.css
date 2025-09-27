@@ -1,0 +1,16 @@
+body{
+background-color: blue;
+
+}
+h1{
+    color: tomato;
+    text-align: center;
+    font-size: 60px;
+}
+p{
+color: black;
+font-size: 30px;
+text-align: center;
+font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
